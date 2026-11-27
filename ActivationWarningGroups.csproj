@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>ActivationWarningGroups</AssemblyName>
+    <LangVersion>10</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="bin/**;obj/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyDir)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Bindito.Core"><HintPath>$(GameDir)\Bindito.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ModSettings.Core"><HintPath>$(ModSettingsDir)\ModSettings.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ModSettings.Common"><HintPath>$(ModSettingsDir)\ModSettings.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.ModManagerScene"><HintPath>$(GameDir)\Timberborn.ModManagerScene.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.StatusSystem"><HintPath>$(GameDir)\Timberborn.StatusSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.ActivatorSystem"><HintPath>$(GameDir)\Timberborn.ActivatorSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.BaseComponentSystem"><HintPath>$(GameDir)\Timberborn.BaseComponentSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.TickSystem"><HintPath>$(GameDir)\Timberborn.TickSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.SettingsSystem"><HintPath>$(GameDir)\Timberborn.SettingsSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.SingletonSystem"><HintPath>$(GameDir)\Timberborn.SingletonSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.Modding"><HintPath>$(GameDir)\Timberborn.Modding.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Timberborn.Localization"><HintPath>$(GameDir)\Timberborn.Localization.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Collections.Immutable"><HintPath>$(GameDir)\System.Collections.Immutable.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameDir)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIElementsModule"><HintPath>$(GameDir)\UnityEngine.UIElementsModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

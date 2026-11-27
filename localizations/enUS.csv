@@ -1,0 +1,9 @@
+ID,Text,Comment
+Oiltanker.ShowMeTheActivations.Mode,Activation warning grouping,"How dormant/timed activation warnings are grouped in the alert panel"
+Oiltanker.ShowMeTheActivations.Mode.Tooltip,"One row per building: every activator gets its own row. Group by building type: one row per type (water seep, badwater seep, unstable core, and so on) showing the soonest countdown and the total count; click it to cycle through that type. Group by building type and start time: separate rows for different countdowns of the same type. Merge all warnings: one row for everything, with a count; click it to cycle through every activating building. Original game grouping: one row per building type showing only the soonest countdown. Changes apply immediately.","Setting tooltip"
+Oiltanker.ShowMeTheActivations.Mode.Grouped,Group by building type and start time,"One row per building type and activation time"
+Oiltanker.ShowMeTheActivations.Mode.Separate,One row per building,"One row per activator"
+Oiltanker.ShowMeTheActivations.Mode.ByType,Group by building type,"One row per type; soonest countdown plus total count; click cycles that type"
+Oiltanker.ShowMeTheActivations.Mode.MergeAll,Merge all warnings,"One row for everything, with a count; click to cycle through all activators"
+Oiltanker.ShowMeTheActivations.Mode.Vanilla,Original game grouping,"One row per building type showing only the soonest countdown"
+Oiltanker.ShowMeTheActivations.Merged,All activation warnings,"Merge-all row label"

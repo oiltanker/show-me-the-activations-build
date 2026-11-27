@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+
+# Packages
+*.zip
+
+# IDEs and OS files
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
